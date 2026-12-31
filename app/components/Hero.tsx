@@ -22,7 +22,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative flex min-h-[310px] items-center justify-center rounded-3xl bg-gradient-to-br from-[#b9cbb9] via-[#8fae9c] to-[#d6b18b] p-8">
+        <div className="relative flex min-h-[310px] items-center justify-center rounded-3xl bg-gradient-to-br from-[#b9cbb9] via-[#8fae9c] to-[#d6b18b] px-8 pt-8 pb-24">
           <div className="text-center">
             <div className="text-8xl md:text-9xl">🏔️</div>
             <p className="mt-5 text-lg font-semibold text-[#294638]">The world is waiting.</p>
